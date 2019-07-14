@@ -1,4 +1,4 @@
-This is a wrapper to the [channelAttribution](https://cran.r-project.org/web/packages/ChannelAttribution/index.html) package.
+This R package is a wrapper to the [channelAttribution](https://cran.r-project.org/web/packages/ChannelAttribution/index.html) package.
 
 The `markovreport` function takes a data frame of clickstream data and produces a report using non-heuristic (Markov) and heuristic based attribution models.
 
