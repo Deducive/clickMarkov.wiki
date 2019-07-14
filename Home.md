@@ -7,8 +7,8 @@ You can extract clickstream data using a service such as [Scitylana](https://www
 The assumption is that the `source / medium` channel has been cleaned / consolidated into a new column.
 
 The format is:
-`markovreport(data, date_from, date_to, look_back, channels, goal_number)`
-`markovreport(mydataframe, "2019-06-01", "2019-06-30", 30, "my_source_variable", 4)`
+* `markovreport(data, date_from, date_to, look_back, channels, goal_number)`
+* `markovreport(mydataframe, "2019-06-01", "2019-06-30", 30, "my_source_variable", 4)`
 
 Parameters:
 
