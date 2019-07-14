@@ -4,7 +4,7 @@ The `markovreport` function takes a data frame of clickstream data and produces 
 
 You can extract clickstream data using a service such as [Scitylana](https://www.scitylana.com) .
 
-The assumption is that the `source / medium` channel has been cleaned / consolidated into a new column.
+The assumption is that the `source / medium` channel has been cleaned / consolidated into a new column. It's recommended you do this to prevent different iterations of the same source being counted separately.
 
 The format is:
 * `markovreport(data, date_from, date_to, look_back, channels, goal_number)`
